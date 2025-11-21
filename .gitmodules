@@ -1,0 +1,6 @@
+[submodule "server"]
+	path = server
+	url = https://github.com/blanc08/sig-backend.git
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/blanc08/sig-web.git
